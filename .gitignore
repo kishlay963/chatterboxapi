@@ -1,0 +1,8 @@
+.deps/
+.hf-cache/
+.pip-cache/
+.tmp/
+__pycache__/
+uploads/
+*.log
+
